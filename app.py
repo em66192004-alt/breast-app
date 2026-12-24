@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 
 PROJECT = "توقع سرطان الثدي - Breast Cancer Coimbra"
-STUDENT = "اكتبي اسمك هنا"
+STUDENT = "اسراء محمد عمر"
 
 st.set_page_config(page_title="Breast Cancer App", page_icon="🎗️")
 st.markdown("<style>.stApp {background:#ffd6e7; color:#222;}</style>", unsafe_allow_html=True)
